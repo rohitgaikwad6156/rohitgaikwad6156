@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="611" viewBox="0 0 1180 611">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1117"/><stop offset="1" stop-color="#161b22"/></linearGradient></defs>
+<rect width="1180" height="611" rx="14" fill="url(#bg)"/>
+<circle cx="28" cy="26" r="7" fill="#ff5f57"/><circle cx="52" cy="26" r="7" fill="#febc2e"/><circle cx="76" cy="26" r="7" fill="#28c840"/>
+<text x="590" y="31" text-anchor="middle" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="14" fill="#8b949e">rohit@github: ~/profile</text>
+<text xml:space="preserve" x="26" y="58" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="15.5" fill="#e6edf3">    ░░░                                     ░░░</text>
+<text xml:space="preserve" x="640" y="58" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="15.5"><tspan fill="#a5d6ff">hit@github</tspan></text>
+<text xml:space="preserve" x="26" y="79" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="15.5" fill="#e6edf3">   ░░░░░░░                 ░             ░░░░░░░</text>
+<text xml:space="preserve" x="640" y="79" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="15.5"><tspan fill="#484f58">-----------------------</tspan></text>
+<text xml:space="preserve" x="26" y="100" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="15.5" fill="#e6edf3">  ░░▓▒ ░░▒▒░░     ░░░▒░░░░ ░▒░        ░░▒░░░ ▒▓░░</text>
+<text xml:space="preserve" x="640" y="100" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="15.5"><tspan fill="#ffa657" font-weight="bold">:</tspan><tspan fill="#a5d6ff"> .......... Engineering Student</tspan></text>
+<text xml:space="preserve" x="26" y="121" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="15.5" fill="#e6edf3">   ▒▓▓▒ ░░░░▒▒░ ░░░░░░░▒▒▒▒▒░▒▒░    ░▒▒░░░░ ▒▓█▓</text>
+<text xml:space="preserve" x="640" y="121" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="15.5"><tspan fill="#ffa657" font-weight="bold">st:</tspan><tspan fill="#a5d6ff"> ........ PCCOE, Pune</tspan></text>
+<text xml:space="preserve" x="26" y="142" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="15.5" fill="#e6edf3">   ▓█▓▓▒░ ░░░░▒░░░░░░░░░░░░░▒░░░░░░░▒░░░░░░▒▓▓█▓</text>
+<text xml:space="preserve" x="640" y="142" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="15.5"><tspan fill="#ffa657" font-weight="bold">llege:</tspan><tspan fill="#a5d6ff"> ..... Pimpri Chinchwad</tspan></text>
+<text xml:space="preserve" x="26" y="163" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="15.5" fill="#e6edf3">   ▓█▓▓▓▓▒░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░▒▓▓▓▓█▓░</text>
+<text xml:space="preserve" x="640" y="163" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="15.5"><tspan fill="#a5d6ff">............. College of Engg.</tspan></text>
+<text xml:space="preserve" x="26" y="184" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="15.5" fill="#e6edf3">   ▒▓▓▓▓▓▒░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░▒▓▓▓▓▓▓░</text>
+<text xml:space="preserve" x="640" y="184" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="15.5"><tspan fill="#ffa657" font-weight="bold">time:</tspan><tspan fill="#a5d6ff"> ...... Building &amp; shipping</tspan></text>
+<text xml:space="preserve" x="26" y="205" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="15.5" fill="#e6edf3">  ░░▓▓▓▓░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ ░▒▓▓▓░░</text>
+<text xml:space="preserve" x="640" y="205" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="15.5"><tspan fill="#ffa657" font-weight="bold">rnel:</tspan><tspan fill="#a5d6ff"> ...... Codeforces / DSA</tspan></text>
+<text xml:space="preserve" x="26" y="226" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="15.5" fill="#e6edf3">   ░░▓▒ ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ ░▓░░░</text>
+<text xml:space="preserve" x="640" y="226" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="15.5"><tspan fill="#ffa657" font-weight="bold">E:</tspan><tspan fill="#a5d6ff"> ......... VS Code</tspan></text>
+<text xml:space="preserve" x="26" y="247" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="15.5" fill="#e6edf3">    ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░</text>
+<text xml:space="preserve" x="640" y="247" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="15.5"><tspan fill="#ffa657" font-weight="bold">nguages:</tspan><tspan fill="#a5d6ff"> ... Python, Java,</tspan></text>
+<text xml:space="preserve" x="26" y="268" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="15.5" fill="#e6edf3">    ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░</text>
+<text xml:space="preserve" x="640" y="268" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="15.5"><tspan fill="#a5d6ff">............. JS, TypeScript</tspan></text>
+<text xml:space="preserve" x="26" y="289" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="15.5" fill="#e6edf3">    ░░░░░▒▒▒▒▒▒░░░░░░░░░░░░░░░░░░░░░░▒▒▒▒░░░░░░</text>
+<text xml:space="preserve" x="640" y="289" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="15.5"><tspan fill="#ffa657" font-weight="bold">b:</tspan><tspan fill="#a5d6ff"> ......... HTML, CSS</tspan></text>
+<text xml:space="preserve" x="26" y="310" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="15.5" fill="#e6edf3">    ░░░▒▓▓▓▓████▓░░░░░░░░░░░░░░░░░▒███▓▓▓▓▓▒░░░░</text>
+<text xml:space="preserve" x="640" y="310" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="15.5"><tspan fill="#ffa657" font-weight="bold">bbies:</tspan><tspan fill="#a5d6ff"> ..... AI / GenAI, Web Dev</tspan></text>
+<text xml:space="preserve" x="26" y="331" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="15.5" fill="#e6edf3">    ░░░░░░   ░▓███▒░░░░░░░░░░░░░▒███▒▒██░░░░░░░░</text>
+<text xml:space="preserve" x="26" y="352" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="15.5" fill="#e6edf3">  ░░░░░░░░    ▓█▒▓██▓▒░░░░░░░▒▓▓██▒  ░▓▓░░░░░░░░░</text>
+<text xml:space="preserve" x="640" y="352" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="15.5"><tspan fill="#a5d6ff">ntact</tspan></text>
+<text xml:space="preserve" x="26" y="373" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="15.5" fill="#e6edf3">   ░░░░░░░▒░░░░▒░░░▒▒▒░▒▒▒▒▒░▒▒▒▒░▒░░░░░▒░░░░░░░</text>
+<text xml:space="preserve" x="640" y="373" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="15.5"><tspan fill="#484f58">-----------------------</tspan></text>
+<text xml:space="preserve" x="26" y="394" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="15.5" fill="#e6edf3">    ░░░░░░░▒▒▒▒▒▒▒▓▓▓██▓▒▒▒▓██▓▓▒▒▒▒▒▒▒▒░░░░░░░</text>
+<text xml:space="preserve" x="640" y="394" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="15.5"><tspan fill="#ffa657" font-weight="bold">ail:</tspan><tspan fill="#a5d6ff"> ....... grohit6156@gmail.com</tspan></text>
+<text xml:space="preserve" x="26" y="415" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="15.5" fill="#e6edf3">   ░░░░░░░░░░░░▒███████▓▒░▒▓██████▓▒░░░░░░░░░░░░</text>
+<text xml:space="preserve" x="640" y="415" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="15.5"><tspan fill="#ffa657" font-weight="bold">nkedIn:</tspan><tspan fill="#a5d6ff"> .... rohit-gaikwad-514186384</tspan></text>
+<text xml:space="preserve" x="26" y="436" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="15.5" fill="#e6edf3">      ░░░░░░░▒▓█████████████████████▓▒░░░░░░░░</text>
+<text xml:space="preserve" x="640" y="436" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="15.5"><tspan fill="#ffa657" font-weight="bold">tHub:</tspan><tspan fill="#a5d6ff"> ...... rohitgaikwad6156</tspan></text>
+<text xml:space="preserve" x="26" y="457" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="15.5" fill="#e6edf3">       ░░░░░▒███████████▓▓████████████░░░░░░</text>
+<text xml:space="preserve" x="26" y="478" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="15.5" fill="#e6edf3">         ░░ ▓█████████████████████████▒░░░</text>
+<text xml:space="preserve" x="640" y="478" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="15.5"><tspan fill="#a5d6ff">tHub Stats</tspan></text>
+<text xml:space="preserve" x="26" y="499" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="15.5" fill="#e6edf3">            ░▓▓▓████████████████████▓▓░</text>
+<text xml:space="preserve" x="640" y="499" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="15.5"><tspan fill="#484f58">-----------------------</tspan></text>
+<text xml:space="preserve" x="26" y="520" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="15.5" fill="#e6edf3">              ░░▒▒▓▓▓██████████▓▓▒▒░░</text>
+<text xml:space="preserve" x="640" y="520" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="15.5"><tspan fill="#ffa657" font-weight="bold">pos:</tspan><tspan fill="#a5d6ff"> ....... 13 public</tspan></text>
+<text xml:space="preserve" x="26" y="541" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="15.5" fill="#e6edf3">                      ░░░░░░░░</text>
+<text xml:space="preserve" x="640" y="541" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="15.5"><tspan fill="#ffa657" font-weight="bold">ntribs:</tspan><tspan fill="#a5d6ff"> .... 166 last year</tspan></text>
+<text xml:space="preserve" x="26" y="562" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="15.5" fill="#e6edf3"></text>
+<text xml:space="preserve" x="640" y="562" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="15.5"><tspan fill="#ffa657" font-weight="bold">cus:</tspan><tspan fill="#a5d6ff"> ....... AI, web apps, DSA</tspan></text>
+</svg>
