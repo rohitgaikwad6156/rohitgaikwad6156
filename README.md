@@ -1,16 +1,39 @@
-## Hi there 👋
+```text
+   :::.                                :::.      rohit@github
+  .--:--:.      ....    :.         .:--::-:.     -------------------------
+ .:**:::---: .:::--==--::--.     :---:::+*-.     OS: .................... Engineering Student, Pune
+ .=%#*::::-==::--------==----:.:=--::::+#%*.     Host: .................. Pimpri Chinchwad College of Engineering, Pune
+ .+@##*-::::---------------------::::-*##%#.     Uptime: ................ Building, learning, shipping
+ .=#####=:::---------------------:::-*####+.     Kernel: ................ Competitive Programming (Codeforces)
+ .:+##+-:::-----------------------:::-+*#*-:     IDE: ................... VS Code
+  :-+=::::-------------------------::::-+-:.     Languages.Programming: . Python, Java, JavaScript, TypeScript
+  .::::::--------------------------:::::::.      Languages.Web: ......... HTML, CSS
+   .:::.::::::------------------::::::::::.      Hobbies.Software: ...... AI / GenAI, Web Development
+   :::=+**##*=-----------------=+***++=:::.      Hobbies.Projects: ...... Building things that solve real problems
+  .:::=++++*%@%+::----------:=#@%###++=:::.
+ ..::::::   +@%@#+=--::::--=*@%= =@* ::::::..    Contact
+ .::::::--. =*-=**+-:-----+**+-..:---::::::.     -------------------------
+ ..::::::=======+**##===*##*===+++==-:::::...    Email: ................. grohit6156@gmail.com
+ ..:::::::---+#@@@@@%=-=%@@@@@#+---::::::::.     LinkedIn: .............. rohit-gaikwad-514186384
+   ..::::::=#%%%@@@@@@@@@@@@@%%%#=::::::...      GitHub: ................ rohitgaikwad6156
+      .:::-@@@@@@@@@%##%%%@@@@@@@%:::::.
+       ...-#%@@@@@@@@@@@@@@@@@@@@#::..           GitHub Stats
+          .-=+##%@@@@@@@@@@@@%#*+-               -------------------------
+              .:--=++****+==-:.                  Repos: ................. 12 public
+                                                 Contributions: ......... 166 in the last year
+                                                 Focus: ................. AI projects, web apps, DSA
+```
 
-<!--
-**rohitgaikwad6156/rohitgaikwad6156** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Featured projects
 
-Here are some ideas to get you started:
+- **GreenPulse-AI** — Python
+- **Safe-Route** — Python
+- **PCCOE-RAG-based-chat-bot** — TypeScript
+- **Real-time-voice-assistant** — Python
+- **Receipt-and-Expence-Tracker** — Python
+- **java-project** — Java
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Connect
+
+- LinkedIn: https://www.linkedin.com/in/rohit-gaikwad-514186384/
+- Email: grohit6156@gmail.com
