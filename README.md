@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./profile.png" alt="Rohit Gaikwad — neofetch profile with ASCII cat" width="100%" />
+  <img src="./profile-v2.png" alt="Rohit Gaikwad — neofetch profile with ASCII cat" width="100%" />
 </p>
 
 
